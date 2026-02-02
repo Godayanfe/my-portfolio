@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Client Portfolio</title>
+
+    <link rel="stylesheet" href="client.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="name">Oluwatosin Rotimi
+            <p> 08063699829 </p>
+            <p> oluwatosinrotimi@gmail.com</p>
+        </div>
+
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <img src="wallpaper.jpg" alt="Profile Image">
+            <div>
+                <h3>Oluwatosin Rotimi</h3>
+                <p>
+                    Hi, I am Oluwatosin Rotimi!
+                    I am a motivated web developer with 2 years plus of experience,
+                    passionate about building responsive and user-friendly web applications.
+                    I enjoy learning new technologies and solving real-world problems.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML">
+                <h4>HTML</h4>
+                <p>2 years experience</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript">
+                <h4>JavaScript</h4>
+                <p>1.5 years experience</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java">
+                <h4>Java</h4>
+                <p>0.5 years experience</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png" alt="React">
+                <h4>React</h4>
+                <p>1 year experience</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" alt="Node.js">
+                <h4>Node.js</h4>
+                <p>1 year experience</p>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS">
+                <h4>CSS</h4>
+                <p>2 years experience</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <strong>Portfolio Website:</strong>
+            <p>Designed a personal portfolio website using HTML, CSS, and JavaScript.</p>
+            <br>
+        </div>
+
+        <div class="project">
+            <strong>Task Manager App:</strong>
+            <p>Built a task management app with dynamic task addition and deletion.</p>
+            <br>
+        </div>
+
+        <div class="project">
+            <strong>School Dashboard:</strong>
+            <p>Developed a dashboard for school management.</p>
+            <br>
+        </div>
+    </section>
+
+    <section id="recommendations">
+        <h2>Recommendations</h2>
+
+        <div id="recommendationList">
+            <div class="recommendation">Oluwatosin is a dedicated developer with great attention to detail.</div>
+            <div class="recommendation">She consistently delivers quality work on time.</div>
+            <div class="recommendation">A fast learner who adapts quickly to new technologies.</div>
+        </div>
+
+        <h3>Leave a Recommendation</h3>
+        <textarea id="recommendationText" placeholder="Write your recommendation here..."></textarea>
+        <button onclick="addRecommendation()">Submit</button>
+    </section>
+
+    <a href="#" class="home-icon">🏠</a>
+
+    <script>
+        function addRecommendation() {
+            let text = document.getElementById("recommendationText").value;
+
+            if (text.trim() === "") {
+                alert("Please enter a recommendation.");
+                return;
+            }
+
+            let div = document.createElement("div");
+            div.className = "recommendation";
+            div.innerText = text;
+
+            document.getElementById("recommendationList").appendChild(div);
+            document.getElementById("recommendationText").value = "";
+
+            alert("Thank you! Your recommendation has been submitted.");
+        }
+    </script>
+
+</body>
+
+</html>
